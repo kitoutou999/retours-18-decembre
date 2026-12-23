@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Retours du 18 décembre</title>
+<meta name="claude:search" content="Compte rendu visuel des correctifs apportés au salon virtuel et au site GlobaNova après la démo du 18 décembre. Avant et après en images et en vidéos : regard des participants, plein écran, écran d'accès, profil et atelier d'avatar. Fond orange granuleux, titres Petrona, textes Manrope.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Petrona:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F0F6EF,#21140a);--ink:light-dark(#42230C,#F5EBDD);--soft:light-dark(#6b4c33,#d3bda5);--line:light-dark(#42230c2e,#f5ebdd33);--card:light-dark(#fff,#321f11);--or:#FB9417}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+header,section,footer{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+header>*,section>*,footer>*{max-width:1240px;margin-inline:auto}
+header{background:#F6A53C url(img/fond.jpg) center/cover;color:#42230C;padding-block:clamp(48px,8vw,104px)}
+h1,h2{font-family:Petrona,Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,60px);margin-block:0 16px}
+h2{font-size:clamp(30px,4vw,42px);margin-block:0 32px}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px}
+p{margin:0;max-width:64ch}
+header p{font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+nav a{background:#42230C;color:#F0F6EF;padding:11px 18px;border-radius:8px;text-decoration:none}
+a:focus-visible,video:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+section+section{border-top:1px solid var(--line)}
+article{margin-bottom:clamp(40px,5vw,64px)}
+article:last-child{margin-bottom:0}
+article>p{color:var(--soft)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.cote{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;margin-bottom:clamp(40px,5vw,64px)}
+.cote article{margin:0}
+.cote .duo{gap:10px}
+figure{margin:0}
+figure img,figure video{display:block;width:100%;height:auto;border-radius:10px;background:#7a5f45}
+figcaption{margin-bottom:8px;font-weight:600;font-size:14px;color:var(--soft)}
+.ap figcaption{color:var(--ink)}
+.ap figcaption::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--or);margin-right:8px}
+.seul{margin-top:18px}
+.pan{position:relative}
+.pan span{position:absolute;left:10px;background:#42230ce6;color:#F0F6EF;font-size:13px;padding:3px 10px;border-radius:6px}
+.temps{margin-top:18px;display:grid;gap:14px}
+.temps div{display:grid;grid-template-columns:3fr 17fr 20fr;text-align:center;font-size:14px;border-radius:8px;overflow:hidden;background:var(--card)}
+.temps b{font-weight:600;padding:12px 6px}
+.vide{color:var(--soft)}.dem{background:#42230C;color:#F0F6EF}.ouv{background:var(--or);color:#42230C}
+.temps .av{grid-template-columns:3fr 2fr 35fr}
+.ligne{display:grid;grid-template-columns:23fr 17fr;gap:8px;max-width:none;margin-top:6px;font-size:14px;color:var(--soft)}
+footer{background:#42230C;color:#F0F6EF}
+footer ul{padding-left:20px;margin-block:0}footer li{margin-bottom:10px;max-width:70ch}
+footer h2{margin-bottom:20px}
+@media(max-width:760px){.cote{grid-template-columns:minmax(0,1fr)}.large{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<h1>Retours du 18 décembre&nbsp;: ce qui a changé</h1>
+<p>Les corrections apportées après la démo, avant et après.</p>
+<nav><a href="#salon">Dans le salon</a><a href="#acces">Accès au salon</a><a href="#profil">Profil et avatar</a></nav>
+</header>
+
+<section id="salon">
+<h2>Dans le salon</h2>
+
+<article>
+<h3>La tête suit le regard</h3>
+<p>Quand une personne tourne sa caméra, les autres voient maintenant sa tête tourner. Avant, elle restait bloquée.</p>
+<div class="duo large">
+<figure><figcaption>Avant</figcaption><div class="pan"><video src="video/regard-avant.mp4" poster="img/regard-avant.jpg" muted loop playsinline controls preload="metadata" aria-label="Avant : Camille tourne sa caméra, sa tête ne bouge pas pour Thomas"></video><span style="top:10px">Écran de Camille</span><span style="bottom:56px">Camille vue par Thomas</span></div></figure>
+<figure class="ap"><figcaption>Après</figcaption><div class="pan"><video src="video/regard-apres.mp4" poster="img/regard-apres.jpg" muted loop playsinline controls preload="metadata" aria-label="Après : la tête de Camille tourne avec sa caméra"></video><span style="top:10px">Écran de Camille</span><span style="bottom:56px">Camille vue par Thomas</span></div></figure>
+</div>
+</article>
+
+<article>
+<h3>Plein écran</h3>
+<p>Le même bouton ouvre et referme le plein écran, et on revient bien sur le site. «&nbsp;Quitter le salon&nbsp;» reste toujours visible.</p>
+<figure class="ap seul"><video src="video/plein-ecran.mp4" poster="img/plein-ecran.jpg" muted loop playsinline controls preload="metadata" aria-label="Entrée dans le salon, passage en plein écran, retour, puis sortie du salon"></video></figure>
+</article>
+
+<div class="cote">
+<article><h3>Étiquettes</h3><p>Nom complet affiché, et texte de Nova plus net.</p>
+<div class="duo"><figure><figcaption>Avant</figcaption><img src="img/etiquettes-avant.jpg" alt="Nom coupé : Camille Bea…"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/etiquettes-apres.jpg" alt="Nom complet : Camille Beaumont-Dupont"></figure></div></article>
+<article><h3>Infobulles</h3><p>Même style partout&nbsp;: Manrope Regular, majuscules, texte raccourci.</p>
+<div class="duo"><figure><figcaption>Avant</figcaption><img src="img/infobulle-avant.jpg" alt="Passer en vue 3e personne (V)"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/infobulle-apres.jpg" alt="VUE 3E PERSONNE (V)"></figure></div></article>
+<article><h3>Bouton de chat actif</h3><p>Contour vert redessiné, régulier sur tout le tour.</p>
+<div class="duo"><figure><figcaption>Avant</figcaption><img src="img/chat-avant.jpg" alt="Contour vert irrégulier"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/chat-apres.jpg" alt="Contour vert régulier"></figure></div></article>
+<article><h3>Bouton «&nbsp;+ Nouveau&nbsp;»</h3><p>Contour de la même épaisseur à gauche et à droite.</p>
+<div class="duo"><figure><figcaption>Avant</figcaption><img src="img/nouveau-avant.jpg" alt="Contour plus épais à droite"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/nouveau-apres.jpg" alt="Contour régulier"></figure></div></article>
+</div>
+</section>
+
+<section id="acces">
+<h2>Accès au salon</h2>
+<article>
+<h3>Écran d'entrée à la charte</h3>
+<p>Fond, icône et libellé des groupes de parole, barre de chargement aux couleurs de la marque, bouton en Manrope Regular majuscule.</p>
+<div class="duo large"><figure><figcaption>Avant</figcaption><img src="img/entree-avant.jpg" alt="Ancien écran d'entrée sur fond clair"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/entree-apres.jpg" alt="Nouvel écran d'entrée orange, Groupes de parole"></figure></div>
+</article>
+<article>
+<h3>Attente et bouton «&nbsp;Quitter le salon&nbsp;»</h3>
+<p>Message en orange Convivialité #FB9417. Le bouton reprend la forme et la typographie des autres boutons du site.</p>
+<div class="duo large"><figure><figcaption>Avant</figcaption><img src="img/attente-avant.jpg" alt="Message d'attente jaune, bouton arrondi"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/attente-apres.jpg" alt="Message d'attente orange, bouton à la charte"></figure></div>
+</article>
+<article>
+<h3>Le salon démarre avant l'ouverture du lien</h3>
+<p>Il se lance 3 minutes avant l'heure d'accès réglée dans le backend, pour être prêt au premier clic. Exemple avec une séance à 17h30 et un lien ouvert 20 minutes avant&nbsp;:</p>
+<div class="temps">
+<figure><figcaption>Avant</figcaption><div class="av"><b class="vide">&nbsp;</b><b class="dem" aria-label="Attente"></b><b class="ouv">Salon prêt</b></div><p class="ligne"><span>17h10 lien ouvert et démarrage, 1 à 2 minutes d'attente</span><span>17h30 séance</span></p></figure>
+<figure class="ap"><figcaption>Après</figcaption><div style="grid-template-columns:3fr 37fr"><b class="dem" aria-label="Démarrage"></b><b class="ouv">Salon prêt dès l'ouverture du lien</b></div>
+<p class="ligne"><span>17h07 démarrage, 17h10 lien ouvert</span><span>17h30 séance</span></p></figure>
+</div>
+</article>
+</section>
+
+<section id="profil">
+<h2>Profil et avatar</h2>
+<article>
+<h3>L'avatar dans le profil</h3>
+<p>Le portrait est créé à l'enregistrement de l'avatar. Un avatar enregistré avant la mise à jour garde l'icône jusqu'au prochain enregistrement.</p>
+<div class="duo"><figure><figcaption>Avant</figcaption><img src="img/profil-avant.jpg" alt="Profil avec une icône générique"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/profil-apres.jpg" alt="Profil avec le portrait de l'avatar"></figure></div>
+</article>
+<article>
+<h3>L'avatar en haut de chaque page</h3>
+<p>Le portrait remplace la lettre à côté du nom, et change dès que l'avatar est enregistré.</p>
+<div class="duo large"><figure><figcaption>Avant</figcaption><img src="img/entete-avant.jpg" alt="Cercle avec la lettre C à côté du nom"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/entete-apres.jpg" alt="Cercle avec le portrait de l'avatar à côté du nom"></figure></div>
+</article>
+<article>
+<h3>Bande supprimée dans l'atelier</h3>
+<p>Le fond couvre toute la page d'un seul tenant, sans coupure en haut.</p>
+<div class="duo large"><figure><figcaption>Avant</figcaption><img src="img/atelier-avant.jpg" alt="Coupure visible en haut du fond"></figure><figure class="ap"><figcaption>Après</figcaption><img src="img/atelier-apres.jpg" alt="Fond continu"></figure></div>
+</article>
+</section>
+<script>
+{
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calme) {
+    const vue = new IntersectionObserver(l => l.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), {threshold: .25});
+    document.querySelectorAll('video[muted]').forEach(v => vue.observe(v));
+  }
+}
+</script>
+</body>
+</html>
